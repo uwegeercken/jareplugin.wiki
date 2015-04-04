@@ -1,4 +1,4 @@
-## Welcome to the jareplugin wiki!
+### Welcome to the jareplugin wiki!
 
 The jareplugin is a Pentaho PDI (Pentaho Data Integration) plugin step. It connects the transformation to a ruleengine and allows to
 
