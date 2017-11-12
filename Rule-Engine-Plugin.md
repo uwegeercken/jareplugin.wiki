@@ -6,6 +6,9 @@
 	The Rule Engine Plugin allows to run business rules against each row of data. For the maintenance of the business rules and actions the Business Rules Maintenance Tool - a web application - is used. Once the business logic is complete, the relevant project is exported from the tool in form of a zip file. The zip file is then referenced in the &quot;Rules File Name&quot; field.
 </p>
 <p>
+The main output of the step delivers as many output rows, as there are input rows. The detailed output of the step delivers one output row per defined business rule; if there are 1000 input rows and 5 rules defined in the project zip file, then 5000 output rows are deliverd to the detailed output.
+</p>
+<p>
 	Note: make sure that inside the project in the Business Rules Maintenance Tool you define fields that correspond to the names of the fields in the transformation.
 </p>
 <p>
