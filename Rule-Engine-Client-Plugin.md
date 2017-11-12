@@ -37,7 +37,7 @@
   </table> 
 
 <h3>Metadata Injection Support</h3>
-<p>You can use the Metadata Injection supported fields with ETL Metadata Injection step to pass metadata to your transformation at runtime. The following Option and Value fields of the Rule Engine step support metadata injection: Rules File Name and Rule Results Step Output Type
+<p>You can use the Metadata Injection supported fields with ETL Metadata Injection step to pass metadata to your transformation at runtime. The following Option and Value fields of the Rule Engine step support metadata injection: Server and Server Port.
 
 </p>
 </p>
