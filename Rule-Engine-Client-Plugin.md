@@ -3,7 +3,7 @@
 
 <h3>Description</h3>
 <p>
-	The Rule Engine Client Plugin allows to run business rules against each row of data. This plugin differs from the regular Rule Engine plugin; in this case the rule engine is running in client/server mode. The plugin connects to the server and the rules are executed on the server.
+	The Rule Engine Client Plugin allows to run business rules against each row of data. This plugin differs from the regular Rule Engine plugin; in this case the rule engine is running in client/server mode. The plugin connects to the server and the rules are executed on the server. The server returns the results of the ruleengine in terms of failed rules, failed groups, skipped groups, etc. But the detailed results are collected on the server and are not available within PDI.
 </p>
 <p>For the maintenance of the business rules and actions the Business Rules Maintenance Tool - a web application - is used. Once the business logic is complete, the relevant project is exported from the tool in form of a zip file. The zip file is then referenced in the &quot;Rules File Name&quot; field.
 </p>
