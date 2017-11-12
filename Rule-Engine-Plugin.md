@@ -13,12 +13,16 @@
 </p>
 
 <h3>Options</h3>
-<p>The table below describes the options available for the Fixed File Input step:</p>
+<p>The table below describes the options available for the Rule Engine step:</p>
 
  <table style="width:100%">
   <tr halign="left">
     <th>Option</th>
     <th>Description</th>
+  </tr>
+<tr>
+    <td>Step Name</td>
+    <td>The name of the step.</td>
   </tr>
   <tr>
     <td>Rules File Name</td>
