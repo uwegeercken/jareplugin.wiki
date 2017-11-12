@@ -1,19 +1,4 @@
-<!DOCTYPE html>
-<html lang="en">
-	<head>
-		<title>Rule Engine Plugin</title>
 
-<style>
-table, th, td {
-    border: 1px solid black;
-    border-collapse: collapse;
-}
-th, td {
-    padding: 10px;
-    text-align: left;    
-}
-</style>
-	</head>
 <p><h2>Rule Engine Plugin</h2>
 
 <h3>Description</h3>
@@ -58,5 +43,3 @@ th, td {
 
 </p>
 </p>
-</body>
-</html>
